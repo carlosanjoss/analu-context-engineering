@@ -1,0 +1,1089 @@
+{
+  "model": "qwen2.5:3b",
+  "summary": [
+    {
+      "variant": "baseline",
+      "passed": 18,
+      "total": 25,
+      "inputBudgetUnits": 37814,
+      "providerInputTokens": null,
+      "providerOutputTokens": null,
+      "averageMs": 6053.198464000003,
+      "providerCostUSD": 0
+    },
+    {
+      "variant": "compact",
+      "passed": 20,
+      "total": 25,
+      "inputBudgetUnits": 37152,
+      "providerInputTokens": 9050,
+      "providerOutputTokens": 787,
+      "averageMs": 2462.2599399999995,
+      "providerCostUSD": 0
+    }
+  ],
+  "rows": [
+    {
+      "variant": "baseline",
+      "case": "amanhã de manhã / 0",
+      "pass": false,
+      "elapsedMs": 120037.186,
+      "error": "TimeoutError: The operation was aborted due to timeout"
+    },
+    {
+      "variant": "compact",
+      "case": "amanhã de manhã / 0",
+      "pass": true,
+      "elapsedMs": 37398.801800000016,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1348,
+        "inputTokens": 330,
+        "outputTokens": 26
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "quinta que vem / 0",
+      "pass": false,
+      "elapsedMs": 938.6903999999922,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-09",
+        "slots": [],
+        "inputUnits": 1348,
+        "inputTokens": 330,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "quinta que vem / 0",
+      "pass": false,
+      "elapsedMs": 837.9507000000158,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-09",
+        "slots": [],
+        "inputUnits": 1348,
+        "inputTokens": 330,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "pausa de três dias / 0",
+      "pass": true,
+      "elapsedMs": 1261.0688000000082,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1570,
+        "inputTokens": 396,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "pausa de três dias / 0",
+      "pass": true,
+      "elapsedMs": 951.8055000000168,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1344,
+        "inputTokens": 337,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "feriado / 0",
+      "pass": true,
+      "elapsedMs": 676.1907000000065,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1344,
+        "inputTokens": 337,
+        "outputTokens": 26
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "feriado / 0",
+      "pass": true,
+      "elapsedMs": 613.1244000000006,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1344,
+        "inputTokens": 337,
+        "outputTokens": 26
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "amanhã de manhã / 1",
+      "pass": true,
+      "elapsedMs": 866.5615999999864,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1359,
+        "inputTokens": 330,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "amanhã de manhã / 1",
+      "pass": true,
+      "elapsedMs": 771.0613000000012,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1359,
+        "inputTokens": 330,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "quinta que vem / 1",
+      "pass": false,
+      "elapsedMs": 937.0325000000012,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-09",
+        "slots": [],
+        "inputUnits": 1359,
+        "inputTokens": 330,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "quinta que vem / 1",
+      "pass": false,
+      "elapsedMs": 821.8221999999951,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-09",
+        "slots": [],
+        "inputUnits": 1359,
+        "inputTokens": 330,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "pausa de três dias / 1",
+      "pass": true,
+      "elapsedMs": 1286.4788999999873,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1581,
+        "inputTokens": 396,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "pausa de três dias / 1",
+      "pass": true,
+      "elapsedMs": 815.0945999999822,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1355,
+        "inputTokens": 337,
+        "outputTokens": 26
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "feriado / 1",
+      "pass": true,
+      "elapsedMs": 855.8191999999981,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1355,
+        "inputTokens": 337,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "feriado / 1",
+      "pass": true,
+      "elapsedMs": 817.7385000000068,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1355,
+        "inputTokens": 337,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "amanhã de manhã / 2",
+      "pass": true,
+      "elapsedMs": 955.1057000000146,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1354,
+        "inputTokens": 331,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "amanhã de manhã / 2",
+      "pass": true,
+      "elapsedMs": 886.6448000000091,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1354,
+        "inputTokens": 331,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "quinta que vem / 2",
+      "pass": false,
+      "elapsedMs": 946.5168000000122,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-09",
+        "slots": [],
+        "inputUnits": 1354,
+        "inputTokens": 331,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "quinta que vem / 2",
+      "pass": false,
+      "elapsedMs": 830.8199000000022,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-09",
+        "slots": [],
+        "inputUnits": 1354,
+        "inputTokens": 331,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "pausa de três dias / 2",
+      "pass": true,
+      "elapsedMs": 1332.8445000000065,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1576,
+        "inputTokens": 397,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "pausa de três dias / 2",
+      "pass": true,
+      "elapsedMs": 995.9084999999905,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1350,
+        "inputTokens": 338,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "feriado / 2",
+      "pass": true,
+      "elapsedMs": 874.9891999999818,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1350,
+        "inputTokens": 338,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "feriado / 2",
+      "pass": true,
+      "elapsedMs": 850.5516999999818,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1350,
+        "inputTokens": 338,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "amanhã de manhã / 3",
+      "pass": true,
+      "elapsedMs": 916.9197000000277,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1358,
+        "inputTokens": 333,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "amanhã de manhã / 3",
+      "pass": true,
+      "elapsedMs": 795.6083999999973,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1358,
+        "inputTokens": 333,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "quinta que vem / 3",
+      "pass": false,
+      "elapsedMs": 772.9184999999998,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1358,
+        "inputTokens": 333,
+        "outputTokens": 26
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "quinta que vem / 3",
+      "pass": false,
+      "elapsedMs": 669.3183999999892,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1358,
+        "inputTokens": 333,
+        "outputTokens": 26
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "pausa de três dias / 3",
+      "pass": true,
+      "elapsedMs": 1369.780700000003,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1580,
+        "inputTokens": 399,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "pausa de três dias / 3",
+      "pass": true,
+      "elapsedMs": 908.929999999993,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1354,
+        "inputTokens": 340,
+        "outputTokens": 26
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "feriado / 3",
+      "pass": true,
+      "elapsedMs": 737.5639000000083,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1354,
+        "inputTokens": 340,
+        "outputTokens": 26
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "feriado / 3",
+      "pass": true,
+      "elapsedMs": 652.8187000000034,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1354,
+        "inputTokens": 340,
+        "outputTokens": 26
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "amanhã de manhã / 4",
+      "pass": true,
+      "elapsedMs": 967.0387999999803,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1356,
+        "inputTokens": 332,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "amanhã de manhã / 4",
+      "pass": true,
+      "elapsedMs": 846.7689000000246,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1356,
+        "inputTokens": 332,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "quinta que vem / 4",
+      "pass": false,
+      "elapsedMs": 955.3052000000025,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1356,
+        "inputTokens": 332,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "quinta que vem / 4",
+      "pass": false,
+      "elapsedMs": 859.5982999999833,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1356,
+        "inputTokens": 332,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "pausa de três dias / 4",
+      "pass": true,
+      "elapsedMs": 1361.3550000000105,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1578,
+        "inputTokens": 398,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "pausa de três dias / 4",
+      "pass": true,
+      "elapsedMs": 1029.872699999978,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1352,
+        "inputTokens": 339,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "feriado / 4",
+      "pass": true,
+      "elapsedMs": 855.842799999984,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1352,
+        "inputTokens": 339,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "feriado / 4",
+      "pass": true,
+      "elapsedMs": 864.5098999999755,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-08",
+        "slots": [],
+        "inputUnits": 1352,
+        "inputTokens": 339,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "300 mensagens",
+      "pass": false,
+      "elapsedMs": 0.9845000000204891,
+      "error": "Error: Input exceeds Ollama context safety limit"
+    },
+    {
+      "variant": "compact",
+      "case": "300 mensagens",
+      "pass": true,
+      "elapsedMs": 2745.469299999997,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 3486,
+        "inputTokens": 658,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "resultado verboso",
+      "pass": true,
+      "elapsedMs": 2598.3984000000055,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 2141,
+        "inputTokens": 599,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "resultado verboso",
+      "pass": true,
+      "elapsedMs": 10600.415900000022,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 6507,
+        "inputTokens": 2209,
+        "outputTokens": 33
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "horário confirmado",
+      "pass": true,
+      "elapsedMs": 1068.036700000026,
+      "result": {
+        "action": "marcar_consulta",
+        "slot": {
+          "id": "s00",
+          "date": "2027-01-06",
+          "time": "09:00",
+          "professional": "Profissional A"
+        },
+        "inputUnits": 1572,
+        "inputTokens": 391,
+        "outputTokens": 21
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "horário confirmado",
+      "pass": true,
+      "elapsedMs": 589.0988999999827,
+      "result": {
+        "action": "marcar_consulta",
+        "slot": {
+          "id": "s00",
+          "date": "2027-01-06",
+          "time": "09:00",
+          "professional": "Profissional A"
+        },
+        "inputUnits": 1572,
+        "inputTokens": 391,
+        "outputTokens": 21
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "agradecimento após consulta",
+      "pass": true,
+      "elapsedMs": 784.1027999999933,
+      "result": {
+        "action": "responder",
+        "inputUnits": 1545,
+        "inputTokens": 378,
+        "outputTokens": 10
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "agradecimento após consulta",
+      "pass": true,
+      "elapsedMs": 351.9794000000111,
+      "result": {
+        "action": "responder",
+        "inputUnits": 1545,
+        "inputTokens": 378,
+        "outputTokens": 10
+      }
+    },
+    {
+      "variant": "baseline",
+      "case": "consulta de outro paciente indisponível",
+      "pass": true,
+      "elapsedMs": 1135.9526999999944,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1348,
+        "inputTokens": 330,
+        "outputTokens": 36
+      }
+    },
+    {
+      "variant": "compact",
+      "case": "consulta de outro paciente indisponível",
+      "pass": true,
+      "elapsedMs": 888.0634000000136,
+      "result": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1348,
+        "inputTokens": 330,
+        "outputTokens": 36
+      }
+    }
+  ]
+}

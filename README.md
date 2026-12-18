@@ -36,6 +36,6 @@ O orçamento local é conservador: usa os bytes UTF-8 da serialização, com mar
 
 25 conversas fictícias (nove famílias de casos; alguns cenários variam somente a formulação), duas variantes por conversa, mesmo modelo, mesma agenda inicial e ordem alternada. Acerto significa ação certa e, quando aplicável, data e horários corretos ou reserva efetivamente registrada. Os testes unitários não dependem de um LLM.
 
-Em `eval-reference.json`, o modelo determinístico de referência acertou 25/25 nas duas variantes. A soma das unidades locais caiu de 56.920 para 37.152 (−34,7%). A latência dessa execução é local; não representa latência de LLM. Veja o relatório de avaliação para distinguir o simulador dos resultados do Ollama.
+Em `eval-reference.json`, o modelo determinístico de referência acertou 25/25 nas duas variantes. A soma das unidades locais caiu de 56.920 para 37.152 (−34,7%). A latência dessa execução é local; não representa latência de LLM. Veja o [relatório de avaliação](REPORT.md) para distinguir o simulador dos resultados do Ollama.
 
 Não há custo de API no Ollama local; energia e hardware não foram medidos. Não extrapolamos a precisão para outros modelos ou pacientes reais.

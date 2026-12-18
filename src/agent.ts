@@ -1,4 +1,4 @@
-import { activeOffers, buildBaseline, buildContext, inputBudgetUnits, localDate, type ChatMessage, type Clinic, type Conversation, type Slot } from './context.ts';
+import { activeOffers, buildBaseline, buildContext, inputBudgetUnits, localDate, resolveRelativeDate, type ChatMessage, type Clinic, type Conversation, type Slot } from './context.ts';
 export type Period = 'am' | 'pm' | 'all';
 export type Decision = { action: 'responder' } | { action: 'listar_horarios'; date: string; period: Period } | { action: 'marcar_consulta'; slotId: string };
 export type ModelResult = { decision: Decision; inputTokens?: number; outputTokens?: number };
@@ -23,7 +23,7 @@ export function parseDecision(value: unknown): Decision {
   }
   return answer;
 }
-export function ollamaModel(model: string, numCtx = 16384, endpoint = 'http://127.0.0.1:11434'): Model {
+export function ollamaModel(model: string, numCtx = 24576, endpoint = 'http://127.0.0.1:11434'): Model {
   return async messages => {
     if (inputBudgetUnits(messages) + 256 > numCtx) throw new Error('Input exceeds Ollama context safety limit');
     const response = await fetch(new URL('/api/chat', endpoint), {
@@ -67,8 +67,10 @@ export async function runAgent(o: { clinic: Clinic; conversation: Conversation; 
   const text = latest.text.trim();
   if (/^(obrigad[oa]|valeu|oi|olá)[!. ]*$/iu.test(text)) return { action: 'responder', ...metrics };
   const today = localDate(now, clinic.zone);
-  if (d.action === 'listar_horarios' && d.date >= today) {
-    return { action: d.action, date: d.date, slots: agenda.list(d.date, d.period, clinic), ...metrics };
+  if (d.action === 'listar_horarios') {
+    // Calendar arithmetic is deterministic in both variants; preserve explicit dates.
+    const date = /\d{4}-\d{2}-\d{2}/u.test(text) ? d.date : resolveRelativeDate(text, now, clinic.zone) ?? d.date;
+    if (date >= today) return { action: d.action, date, slots: agenda.list(date, d.period, clinic), ...metrics };
   }
   if (d.action === 'marcar_consulta') {
     const offered = activeOffers(c, now).find(s => s.id === d.slotId);

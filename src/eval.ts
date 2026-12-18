@@ -26,6 +26,7 @@ async function main() {
   const modelArg = process.argv.find(x => x.startsWith('--ollama='))?.slice(9);
   const output = process.argv.find(x => x.startsWith('--output='))?.slice(9);
   const model = modelArg ? ollamaModel(modelArg) : referenceModel;
+  if (modelArg) await model([{ role:'user', content:'Responda com a ação responder.' }]);
   const rows = [];
   for (const [i, scenario] of scenarios().entries()) {
     for (const variant of i % 2 ? ['compact','baseline'] as const : ['baseline','compact'] as const) {

@@ -8,7 +8,7 @@
       "inputBudgetUnits": 56920,
       "providerInputTokens": null,
       "providerOutputTokens": null,
-      "averageMs": 2.0486239999999984,
+      "averageMs": 1.488343999999999,
       "providerCostUSD": null
     },
     {
@@ -18,7 +18,7 @@
       "inputBudgetUnits": 37152,
       "providerInputTokens": null,
       "providerOutputTokens": null,
-      "averageMs": 1.0315720000000033,
+      "averageMs": 0.6812319999999988,
       "providerCostUSD": null
     }
   ],
@@ -27,7 +27,7 @@
       "variant": "baseline",
       "case": "amanhã de manhã / 0",
       "pass": true,
-      "elapsedMs": 30.3014,
+      "elapsedMs": 19.7958,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -52,7 +52,7 @@
       "variant": "compact",
       "case": "amanhã de manhã / 0",
       "pass": true,
-      "elapsedMs": 1.9858000000000118,
+      "elapsedMs": 1.580299999999994,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -77,7 +77,7 @@
       "variant": "compact",
       "case": "quinta que vem / 0",
       "pass": true,
-      "elapsedMs": 0.934599999999989,
+      "elapsedMs": 1.150100000000009,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-07",
@@ -108,7 +108,7 @@
       "variant": "baseline",
       "case": "quinta que vem / 0",
       "pass": true,
-      "elapsedMs": 0.6436999999999955,
+      "elapsedMs": 0.7786999999999864,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-07",
@@ -139,7 +139,7 @@
       "variant": "baseline",
       "case": "pausa de três dias / 0",
       "pass": true,
-      "elapsedMs": 0.9228000000000236,
+      "elapsedMs": 3.465599999999995,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -170,7 +170,7 @@
       "variant": "compact",
       "case": "pausa de três dias / 0",
       "pass": true,
-      "elapsedMs": 2.338700000000017,
+      "elapsedMs": 0.9241999999999848,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -201,7 +201,7 @@
       "variant": "compact",
       "case": "feriado / 0",
       "pass": true,
-      "elapsedMs": 0.8889000000000067,
+      "elapsedMs": 0.6892999999999745,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-08",
@@ -213,7 +213,7 @@
       "variant": "baseline",
       "case": "feriado / 0",
       "pass": true,
-      "elapsedMs": 2.138300000000015,
+      "elapsedMs": 0.518100000000004,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-08",
@@ -225,7 +225,7 @@
       "variant": "baseline",
       "case": "amanhã de manhã / 1",
       "pass": true,
-      "elapsedMs": 0.8923000000000059,
+      "elapsedMs": 0.8452000000000055,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -250,7 +250,7 @@
       "variant": "compact",
       "case": "amanhã de manhã / 1",
       "pass": true,
-      "elapsedMs": 0.7915999999999883,
+      "elapsedMs": 0.6805000000000234,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -275,7 +275,7 @@
       "variant": "compact",
       "case": "quinta que vem / 1",
       "pass": true,
-      "elapsedMs": 0.6560000000000059,
+      "elapsedMs": 0.642799999999994,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-07",
@@ -306,7 +306,7 @@
       "variant": "baseline",
       "case": "quinta que vem / 1",
       "pass": true,
-      "elapsedMs": 0.6307999999999936,
+      "elapsedMs": 0.756699999999995,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-07",
@@ -337,7 +337,7 @@
       "variant": "baseline",
       "case": "pausa de três dias / 1",
       "pass": true,
-      "elapsedMs": 0.6931999999999903,
+      "elapsedMs": 0.7334000000000174,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -368,7 +368,7 @@
       "variant": "compact",
       "case": "pausa de três dias / 1",
       "pass": true,
-      "elapsedMs": 0.7162000000000148,
+      "elapsedMs": 0.39109999999999445,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -399,7 +399,7 @@
       "variant": "compact",
       "case": "feriado / 1",
       "pass": true,
-      "elapsedMs": 0.8503999999999792,
+      "elapsedMs": 0.382000000000005,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-08",
@@ -411,7 +411,7 @@
       "variant": "baseline",
       "case": "feriado / 1",
       "pass": true,
-      "elapsedMs": 0.9805999999999813,
+      "elapsedMs": 0.3557999999999879,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-08",
@@ -423,7 +423,7 @@
       "variant": "baseline",
       "case": "amanhã de manhã / 2",
       "pass": true,
-      "elapsedMs": 0.7228999999999814,
+      "elapsedMs": 0.602800000000002,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -448,7 +448,7 @@
       "variant": "compact",
       "case": "amanhã de manhã / 2",
       "pass": true,
-      "elapsedMs": 0.9698000000000206,
+      "elapsedMs": 0.43659999999999854,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -473,7 +473,7 @@
       "variant": "compact",
       "case": "quinta que vem / 2",
       "pass": true,
-      "elapsedMs": 0.8465999999999951,
+      "elapsedMs": 0.54819999999998,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-07",
@@ -504,7 +504,7 @@
       "variant": "baseline",
       "case": "quinta que vem / 2",
       "pass": true,
-      "elapsedMs": 0.5604999999999905,
+      "elapsedMs": 0.5494999999999948,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-07",
@@ -535,7 +535,7 @@
       "variant": "baseline",
       "case": "pausa de três dias / 2",
       "pass": true,
-      "elapsedMs": 0.511099999999999,
+      "elapsedMs": 0.5789000000000044,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -566,7 +566,7 @@
       "variant": "compact",
       "case": "pausa de três dias / 2",
       "pass": true,
-      "elapsedMs": 0.6439000000000021,
+      "elapsedMs": 0.6206999999999994,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -597,7 +597,7 @@
       "variant": "compact",
       "case": "feriado / 2",
       "pass": true,
-      "elapsedMs": 0.4697999999999922,
+      "elapsedMs": 0.4852999999999952,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-08",
@@ -609,7 +609,7 @@
       "variant": "baseline",
       "case": "feriado / 2",
       "pass": true,
-      "elapsedMs": 0.6837999999999909,
+      "elapsedMs": 0.3856000000000108,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-08",
@@ -621,7 +621,7 @@
       "variant": "baseline",
       "case": "amanhã de manhã / 3",
       "pass": true,
-      "elapsedMs": 1.0954000000000121,
+      "elapsedMs": 0.442799999999977,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -646,7 +646,7 @@
       "variant": "compact",
       "case": "amanhã de manhã / 3",
       "pass": true,
-      "elapsedMs": 0.7676999999999907,
+      "elapsedMs": 0.6415000000000077,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -671,7 +671,7 @@
       "variant": "compact",
       "case": "quinta que vem / 3",
       "pass": true,
-      "elapsedMs": 0.6646000000000072,
+      "elapsedMs": 0.5748000000000104,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-07",
@@ -702,7 +702,7 @@
       "variant": "baseline",
       "case": "quinta que vem / 3",
       "pass": true,
-      "elapsedMs": 0.4958999999999776,
+      "elapsedMs": 0.48980000000000246,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-07",
@@ -733,7 +733,7 @@
       "variant": "baseline",
       "case": "pausa de três dias / 3",
       "pass": true,
-      "elapsedMs": 0.6776999999999873,
+      "elapsedMs": 2.2132000000000005,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -764,7 +764,7 @@
       "variant": "compact",
       "case": "pausa de três dias / 3",
       "pass": true,
-      "elapsedMs": 0.7060000000000173,
+      "elapsedMs": 0.35960000000000036,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -795,7 +795,7 @@
       "variant": "compact",
       "case": "feriado / 3",
       "pass": true,
-      "elapsedMs": 2.5323999999999955,
+      "elapsedMs": 0.36060000000000514,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-08",
@@ -807,7 +807,7 @@
       "variant": "baseline",
       "case": "feriado / 3",
       "pass": true,
-      "elapsedMs": 0.9402000000000044,
+      "elapsedMs": 0.33209999999999695,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-08",
@@ -819,7 +819,7 @@
       "variant": "baseline",
       "case": "amanhã de manhã / 4",
       "pass": true,
-      "elapsedMs": 1.3828000000000031,
+      "elapsedMs": 0.476600000000019,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -844,7 +844,7 @@
       "variant": "compact",
       "case": "amanhã de manhã / 4",
       "pass": true,
-      "elapsedMs": 0.6828000000000145,
+      "elapsedMs": 0.6905999999999892,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -869,7 +869,7 @@
       "variant": "compact",
       "case": "quinta que vem / 4",
       "pass": true,
-      "elapsedMs": 0.9795000000000016,
+      "elapsedMs": 0.5159000000000162,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-07",
@@ -900,7 +900,7 @@
       "variant": "baseline",
       "case": "quinta que vem / 4",
       "pass": true,
-      "elapsedMs": 0.9017000000000053,
+      "elapsedMs": 0.3432999999999993,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-07",
@@ -931,7 +931,7 @@
       "variant": "baseline",
       "case": "pausa de três dias / 4",
       "pass": true,
-      "elapsedMs": 0.851600000000019,
+      "elapsedMs": 0.33979999999999677,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -962,7 +962,7 @@
       "variant": "compact",
       "case": "pausa de três dias / 4",
       "pass": true,
-      "elapsedMs": 0.9368000000000052,
+      "elapsedMs": 0.34379999999998745,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -993,7 +993,7 @@
       "variant": "compact",
       "case": "feriado / 4",
       "pass": true,
-      "elapsedMs": 0.8275999999999897,
+      "elapsedMs": 0.4776999999999987,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-08",
@@ -1005,7 +1005,7 @@
       "variant": "baseline",
       "case": "feriado / 4",
       "pass": true,
-      "elapsedMs": 0.9899000000000058,
+      "elapsedMs": 0.3085000000000093,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-08",
@@ -1017,7 +1017,7 @@
       "variant": "baseline",
       "case": "300 mensagens",
       "pass": true,
-      "elapsedMs": 0.947400000000016,
+      "elapsedMs": 0.5921999999999912,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -1042,7 +1042,7 @@
       "variant": "compact",
       "case": "300 mensagens",
       "pass": true,
-      "elapsedMs": 1.3596000000000004,
+      "elapsedMs": 1.5279999999999916,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -1067,7 +1067,7 @@
       "variant": "compact",
       "case": "resultado verboso",
       "pass": true,
-      "elapsedMs": 1.6073000000000093,
+      "elapsedMs": 1.4226999999999919,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -1098,7 +1098,7 @@
       "variant": "baseline",
       "case": "resultado verboso",
       "pass": true,
-      "elapsedMs": 0.6397999999999797,
+      "elapsedMs": 0.6201999999999828,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-11",
@@ -1129,7 +1129,7 @@
       "variant": "baseline",
       "case": "horário confirmado",
       "pass": true,
-      "elapsedMs": 1.369799999999998,
+      "elapsedMs": 0.9312999999999931,
       "result": {
         "action": "marcar_consulta",
         "slot": {
@@ -1145,7 +1145,7 @@
       "variant": "compact",
       "case": "horário confirmado",
       "pass": true,
-      "elapsedMs": 1.3009000000000128,
+      "elapsedMs": 0.63900000000001,
       "result": {
         "action": "marcar_consulta",
         "slot": {
@@ -1161,7 +1161,7 @@
       "variant": "compact",
       "case": "agradecimento após consulta",
       "pass": true,
-      "elapsedMs": 0.7878000000000043,
+      "elapsedMs": 0.40449999999998454,
       "result": {
         "action": "responder",
         "inputUnits": 1545
@@ -1171,7 +1171,7 @@
       "variant": "baseline",
       "case": "agradecimento após consulta",
       "pass": true,
-      "elapsedMs": 0.5999999999999943,
+      "elapsedMs": 0.2850999999999999,
       "result": {
         "action": "responder",
         "inputUnits": 1545
@@ -1181,7 +1181,7 @@
       "variant": "baseline",
       "case": "consulta de outro paciente indisponível",
       "pass": true,
-      "elapsedMs": 0.6419999999999959,
+      "elapsedMs": 0.46760000000000446,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",
@@ -1200,7 +1200,7 @@
       "variant": "compact",
       "case": "consulta de outro paciente indisponível",
       "pass": true,
-      "elapsedMs": 0.5440000000000111,
+      "elapsedMs": 0.5410000000000252,
       "result": {
         "action": "listar_horarios",
         "date": "2027-01-06",

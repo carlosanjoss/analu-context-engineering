@@ -28,6 +28,20 @@ export function localDate(now: Date, zone: string): string {
   const parts = new Intl.DateTimeFormat('en-CA', { timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(now);
   return ['year', 'month', 'day'].map(k => parts.find(p => p.type === k)!.value).join('-');
 }
+/** Resolves the explicitly documented relative expressions in the clinic calendar. */
+export function resolveRelativeDate(text: string, now: Date, zone: string): string | undefined {
+  const normalized = text.toLocaleLowerCase('pt-BR');
+  const date = new Date(localDate(now, zone) + 'T00:00:00Z');
+  const weekdays = ['domingo','segunda','terça','quarta','quinta','sexta','sábado'];
+  const relative = normalized.match(/\b(domingo|segunda|terça|quarta|quinta|sexta|sábado)(?:-feira)? que vem\b/u);
+  if (/\bdepois de amanhã(?=\s|[?!.]|$)/u.test(normalized)) date.setUTCDate(date.getUTCDate()+2);
+  else if (/\bamanhã(?=\s|[?!.]|$)/u.test(normalized)) date.setUTCDate(date.getUTCDate()+1);
+  else if (relative) {
+    const day = weekdays.indexOf(relative[1]!);
+    date.setUTCDate(date.getUTCDate()+((day-date.getUTCDay()+7)%7 || 7));
+  } else return undefined;
+  return date.toISOString().slice(0,10);
+}
 function dateSystem(clinic: Clinic, now: Date): ChatMessage {
   const weekday = new Intl.DateTimeFormat('pt-BR', { timeZone: clinic.zone, weekday: 'long' }).format(now);
   return { role: 'system', content: 'Data local: ' + localDate(now, clinic.zone) + ' (' + weekday + '). Fuso: ' + clinic.zone };

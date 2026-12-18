@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { test } from 'node:test';
-import { buildContext, buildBaseline, ContextBudgetError, inputBudgetUnits, localDate } from './context.ts';
+import { buildContext, buildBaseline, ContextBudgetError, inputBudgetUnits, localDate, resolveRelativeDate } from './context.ts';
 import { clinic, now, scenarios, slots } from './fixtures.ts';
 import { Agenda, parseDecision, runAgent } from './agent.ts';
 import { referenceModel } from './eval.ts';
@@ -49,4 +49,17 @@ test('agradecimento não executa uma reserva sugerida pelo modelo',async()=>{
   const o=await runAgent({clinic,conversation:s.conversation,now,budget:3500,variant:'compact',agenda,model:async()=>({decision:{action:'marcar_consulta',slotId:'s01'}})});
   assert.equal(o.action,'responder');
   assert.equal(agenda.taken.size,1);
+});
+
+test('datas relativas seguem o calendário local e avançam para a próxima ocorrência',()=>{
+  assert.equal(resolveRelativeDate('quinta que vem',now,clinic.zone),'2027-01-07');
+  assert.equal(resolveRelativeDate('depois de amanhã?',now,clinic.zone),'2027-01-07');
+  assert.equal(resolveRelativeDate('terça que vem',now,clinic.zone),'2027-01-12');
+});
+test('corrige erro de calendário do modelo nas duas variantes',async()=>{
+  const s=pick('quinta');
+  for(const variant of ['compact','baseline'] as const){
+    const o=await runAgent({clinic,conversation:s.conversation,now,budget:3500,variant,agenda:new Agenda(slots,s.conversation),model:async()=>({decision:{action:'listar_horarios',date:'2027-01-14',period:'all'}})});
+    assert.equal(o.date,'2027-01-07');
+  }
 });

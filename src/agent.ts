@@ -23,7 +23,7 @@ export function parseDecision(value: unknown): Decision {
   }
   return answer;
 }
-export function ollamaModel(model: string, numCtx = 24576, endpoint = 'http://127.0.0.1:11434'): Model {
+export function ollamaModel(model: string, numCtx = 24576, endpoint = 'http://127.0.0.1:11434', onResponse?: (raw: string) => void): Model {
   return async messages => {
     if (inputBudgetUnits(messages) + 256 > numCtx) throw new Error('Input exceeds Ollama context safety limit');
     const response = await fetch(new URL('/api/chat', endpoint), {
@@ -33,6 +33,7 @@ export function ollamaModel(model: string, numCtx = 24576, endpoint = 'http://12
     });
     if (!response.ok) throw new Error('Ollama HTTP ' + response.status);
     const data = await response.json() as { message?: { content?: string }; prompt_eval_count?: number; eval_count?: number };
+    onResponse?.(data.message?.content ?? '');
     let raw: unknown;
     try { raw = JSON.parse(data.message?.content ?? ''); } catch { raw = null; }
     return { decision: parseDecision(raw), inputTokens: data.prompt_eval_count, outputTokens: data.eval_count };

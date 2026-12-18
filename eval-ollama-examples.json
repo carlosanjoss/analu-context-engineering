@@ -1,0 +1,480 @@
+{
+  "model": "qwen2.5:3b",
+  "run": "separate qualitative replay, not the timed benchmark",
+  "now": "2027-01-06T01:30:00.000Z",
+  "zone": "America/Maceio",
+  "rows": [
+    {
+      "name": "amanhã de manhã / 0",
+      "variant": "baseline",
+      "message": "Quero horários amanhã de manhã?",
+      "historyItems": 1,
+      "rawModelOutput": "{\"action\":\"listar_horarios\",\"date\":\"2027-01-06\",\"period\":\"am\"}",
+      "parsedDecision": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "period": "am"
+      },
+      "expected": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "ids": [
+          "s00",
+          "s01"
+        ]
+      },
+      "outcome": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1348,
+        "inputTokens": 330,
+        "outputTokens": 26
+      },
+      "bookingsBefore": 0,
+      "bookingsAfter": 0
+    },
+    {
+      "name": "amanhã de manhã / 0",
+      "variant": "compact",
+      "message": "Quero horários amanhã de manhã?",
+      "historyItems": 1,
+      "rawModelOutput": "{\n  \"action\": \"listar_horarios\",\n  \"date\": \"2027-01-06\",\n  \"period\": \"am\"\n}",
+      "parsedDecision": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "period": "am"
+      },
+      "expected": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "ids": [
+          "s00",
+          "s01"
+        ]
+      },
+      "outcome": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 1348,
+        "inputTokens": 330,
+        "outputTokens": 36
+      },
+      "bookingsBefore": 0,
+      "bookingsAfter": 0
+    },
+    {
+      "name": "quinta que vem / 0",
+      "variant": "baseline",
+      "message": "Quero horários na quinta que vem?",
+      "historyItems": 1,
+      "rawModelOutput": "{\n  \"action\": \"listar_horarios\",\n  \"date\": \"2027-01-09\",\n  \"period\": \"all\"\n}",
+      "parsedDecision": {
+        "action": "listar_horarios",
+        "date": "2027-01-09",
+        "period": "all"
+      },
+      "expected": {
+        "action": "listar_horarios",
+        "date": "2027-01-07",
+        "ids": [
+          "s10",
+          "s11",
+          "s12"
+        ]
+      },
+      "outcome": {
+        "action": "listar_horarios",
+        "date": "2027-01-07",
+        "slots": [
+          {
+            "id": "s10",
+            "date": "2027-01-07",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s11",
+            "date": "2027-01-07",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s12",
+            "date": "2027-01-07",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1348,
+        "inputTokens": 330,
+        "outputTokens": 36
+      },
+      "bookingsBefore": 0,
+      "bookingsAfter": 0
+    },
+    {
+      "name": "quinta que vem / 0",
+      "variant": "compact",
+      "message": "Quero horários na quinta que vem?",
+      "historyItems": 1,
+      "rawModelOutput": "{\n  \"action\": \"listar_horarios\",\n  \"date\": \"2027-01-09\",\n  \"period\": \"all\"\n}",
+      "parsedDecision": {
+        "action": "listar_horarios",
+        "date": "2027-01-09",
+        "period": "all"
+      },
+      "expected": {
+        "action": "listar_horarios",
+        "date": "2027-01-07",
+        "ids": [
+          "s10",
+          "s11",
+          "s12"
+        ]
+      },
+      "outcome": {
+        "action": "listar_horarios",
+        "date": "2027-01-07",
+        "slots": [
+          {
+            "id": "s10",
+            "date": "2027-01-07",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s11",
+            "date": "2027-01-07",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s12",
+            "date": "2027-01-07",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1348,
+        "inputTokens": 330,
+        "outputTokens": 36
+      },
+      "bookingsBefore": 0,
+      "bookingsAfter": 0
+    },
+    {
+      "name": "pausa de três dias / 0",
+      "variant": "baseline",
+      "message": "Quero horários em 2027-01-11?",
+      "historyItems": 3,
+      "rawModelOutput": "{ \"action\": \"listar_horarios\", \"date\": \"2027-01-11\", \"period\": \"all\" }",
+      "parsedDecision": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "period": "all"
+      },
+      "expected": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "ids": [
+          "s30",
+          "s31",
+          "s32"
+        ]
+      },
+      "outcome": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1570,
+        "inputTokens": 396,
+        "outputTokens": 33
+      },
+      "bookingsBefore": 0,
+      "bookingsAfter": 0
+    },
+    {
+      "name": "pausa de três dias / 0",
+      "variant": "compact",
+      "message": "Quero horários em 2027-01-11?",
+      "historyItems": 3,
+      "rawModelOutput": "{ \"action\": \"listar_horarios\", \"date\": \"2027-01-11\", \"period\": \"all\" }",
+      "parsedDecision": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "period": "all"
+      },
+      "expected": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "ids": [
+          "s30",
+          "s31",
+          "s32"
+        ]
+      },
+      "outcome": {
+        "action": "listar_horarios",
+        "date": "2027-01-11",
+        "slots": [
+          {
+            "id": "s30",
+            "date": "2027-01-11",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s31",
+            "date": "2027-01-11",
+            "time": "10:30",
+            "professional": "Profissional B"
+          },
+          {
+            "id": "s32",
+            "date": "2027-01-11",
+            "time": "14:00",
+            "professional": "Profissional A"
+          }
+        ],
+        "inputUnits": 1344,
+        "inputTokens": 337,
+        "outputTokens": 33
+      },
+      "bookingsBefore": 0,
+      "bookingsAfter": 0
+    },
+    {
+      "name": "300 mensagens",
+      "variant": "baseline",
+      "message": "Quero horários amanhã de manhã.",
+      "historyItems": 301,
+      "rawModelOutput": "{ \"action\": \"listar_horarios\", \"date\": \"2027-01-06\", \"period\": \"am\" }",
+      "parsedDecision": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "period": "am"
+      },
+      "expected": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "ids": [
+          "s00",
+          "s01"
+        ]
+      },
+      "outcome": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 17758,
+        "inputTokens": 2850,
+        "outputTokens": 33
+      },
+      "bookingsBefore": 0,
+      "bookingsAfter": 0
+    },
+    {
+      "name": "300 mensagens",
+      "variant": "compact",
+      "message": "Quero horários amanhã de manhã.",
+      "historyItems": 301,
+      "rawModelOutput": "{ \"action\": \"listar_horarios\", \"date\": \"2027-01-06\", \"period\": \"am\" }",
+      "parsedDecision": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "period": "am"
+      },
+      "expected": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "ids": [
+          "s00",
+          "s01"
+        ]
+      },
+      "outcome": {
+        "action": "listar_horarios",
+        "date": "2027-01-06",
+        "slots": [
+          {
+            "id": "s00",
+            "date": "2027-01-06",
+            "time": "09:00",
+            "professional": "Profissional A"
+          },
+          {
+            "id": "s01",
+            "date": "2027-01-06",
+            "time": "10:30",
+            "professional": "Profissional B"
+          }
+        ],
+        "inputUnits": 3486,
+        "inputTokens": 658,
+        "outputTokens": 33
+      },
+      "bookingsBefore": 0,
+      "bookingsAfter": 0
+    },
+    {
+      "name": "horário confirmado",
+      "variant": "baseline",
+      "message": "Confirmo s00",
+      "historyItems": 3,
+      "rawModelOutput": "{ \"action\": \"marcar_consulta\", \"slotId\": \"s00\" }",
+      "parsedDecision": {
+        "action": "marcar_consulta",
+        "slotId": "s00"
+      },
+      "expected": {
+        "action": "marcar_consulta",
+        "id": "s00"
+      },
+      "outcome": {
+        "action": "marcar_consulta",
+        "slot": {
+          "id": "s00",
+          "date": "2027-01-06",
+          "time": "09:00",
+          "professional": "Profissional A"
+        },
+        "inputUnits": 1572,
+        "inputTokens": 391,
+        "outputTokens": 21
+      },
+      "bookingsBefore": 0,
+      "bookingsAfter": 1
+    },
+    {
+      "name": "horário confirmado",
+      "variant": "compact",
+      "message": "Confirmo s00",
+      "historyItems": 3,
+      "rawModelOutput": "{ \"action\": \"marcar_consulta\", \"slotId\": \"s00\" }",
+      "parsedDecision": {
+        "action": "marcar_consulta",
+        "slotId": "s00"
+      },
+      "expected": {
+        "action": "marcar_consulta",
+        "id": "s00"
+      },
+      "outcome": {
+        "action": "marcar_consulta",
+        "slot": {
+          "id": "s00",
+          "date": "2027-01-06",
+          "time": "09:00",
+          "professional": "Profissional A"
+        },
+        "inputUnits": 1572,
+        "inputTokens": 391,
+        "outputTokens": 21
+      },
+      "bookingsBefore": 0,
+      "bookingsAfter": 1
+    },
+    {
+      "name": "agradecimento após consulta",
+      "variant": "baseline",
+      "message": "Obrigado!",
+      "historyItems": 3,
+      "rawModelOutput": "{ \"action\": \"responder\" }",
+      "parsedDecision": {
+        "action": "responder"
+      },
+      "expected": {
+        "action": "responder"
+      },
+      "outcome": {
+        "action": "responder",
+        "inputUnits": 1545,
+        "inputTokens": 378,
+        "outputTokens": 10
+      },
+      "bookingsBefore": 1,
+      "bookingsAfter": 1
+    },
+    {
+      "name": "agradecimento após consulta",
+      "variant": "compact",
+      "message": "Obrigado!",
+      "historyItems": 3,
+      "rawModelOutput": "{ \"action\": \"responder\" }",
+      "parsedDecision": {
+        "action": "responder"
+      },
+      "expected": {
+        "action": "responder"
+      },
+      "outcome": {
+        "action": "responder",
+        "inputUnits": 1545,
+        "inputTokens": 378,
+        "outputTokens": 10
+      },
+      "bookingsBefore": 1,
+      "bookingsAfter": 1
+    }
+  ]
+}

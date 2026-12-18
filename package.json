@@ -6,6 +6,8 @@
     "node": ">=22.18.0"
   },
   "scripts": {
-    "test": "node --test src/active-history.test.ts"
+    "test": "node --test src/*.test.ts",
+    "eval": "node src/eval.ts",
+    "demo": "node src/demo.ts"
   }
 }
